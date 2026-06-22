@@ -1,0 +1,6 @@
+{
+  "name": "Alpha",
+  "description": "Professional AI-powered Video Editing Web Application with automated editing, text-to-speech, script generation, and synced music.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

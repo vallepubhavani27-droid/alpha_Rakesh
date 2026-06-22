@@ -1,0 +1,78 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    background-color: #030308;
+    color: #e2e8f0;
+    font-family: ui-sans-serif, system-ui, sans-serif;
+    overflow-x: hidden;
+  }
+}
+
+/* Custom Webkit Scrollbars for professional timeline and grids */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(13, 14, 24, 0.3);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(124, 77, 255, 0.4);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(124, 77, 255, 0.6);
+}
+
+/* Custom premium styles */
+.glass-panel {
+  background: rgba(8, 8, 16, 0.85);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(124, 77, 255, 0.15);
+}
+
+.glass-panel-light {
+  background: rgba(20, 20, 35, 0.6);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.timeline-clip-selected {
+  outline: 2px solid #7C4DFF !important;
+  box-shadow: 0 0 15px rgba(124, 77, 255, 0.4);
+}
+
+/* Waveform pulse and render styles */
+.audio-wave {
+  background-image: repeating-linear-gradient(90deg, rgba(16, 185, 129, 0.5) 0px, rgba(16, 185, 129, 0.5) 2px, transparent 2px, transparent 4px);
+}
+
+.music-wave {
+  background-image: repeating-linear-gradient(90deg, rgba(59, 130, 246, 0.5) 0px, rgba(59, 130, 246, 0.5) 2px, transparent 2px, transparent 4px);
+}
+
+/* Playhead bar animation and line drag handles */
+.playhead-shadow {
+  box-shadow: 0 0 10px #7C4DFF, 0 0 20px rgba(124, 77, 255, 0.5);
+}
+
+@keyframes pulse-glow {
+  0%, 100% {
+    opacity: 0.6;
+    box-shadow: 0 0 10px rgba(124, 77, 255, 0.2);
+  }
+  50% {
+    opacity: 1;
+    box-shadow: 0 0 20px rgba(124, 77, 255, 0.6);
+  }
+}
+
+.glow-btn-active {
+  animation: pulse-glow 2s infinite;
+  border-color: #7C4DFF;
+}
